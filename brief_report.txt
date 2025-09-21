@@ -1,0 +1,37 @@
+
+CORD-19 Sample Dataset Analysis Report
+======================================
+Dataset: metadata_sample.csv
+Rows: 2000, Columns: 9
+
+Publications by Year:
+2019    522
+2020    483
+2021    505
+2022    490
+
+Top Journals:
+The Lancet    300
+BMJ           292
+Nature        291
+JAMA          286
+Cell          285
+Science       283
+Unknown       263
+
+Top Title Words:
+        word  count
+    immunity    783
+transmission    761
+    response    752
+    clinical    744
+        risk    734
+epidemiology    734
+    variants    733
+        sars    730
+         cov    730
+    pandemic    723
+      global    722
+     vaccine    719
+   treatment    706
+      policy    689
